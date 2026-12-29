@@ -1,24 +1,21 @@
 # Deep Research Agent
 
-A comprehensive AI-powered decision support system that provides universal decision support through multi-stage iterative research and evidence-based recommendations.
+A Python research assistant that uses Gemini to ask follow-up questions, assess evidence and write reports with sources. Save a session and resume it when new information arrives.
 
-## 🌟 Overview
+[See a sample report format](https://resume.maswadkar.com/work/deep-research-agent/) · [Set up the project](#setup) · [Explore the research engine](core/research_engine.py)
 
-The Deep Research Agent is a complete, production-ready AI-powered decision support system that provides comprehensive research and analysis for ANY topic through a sophisticated 6-stage iterative process powered by Google Gemini 2.5 Pro.
+## Overview
+
+**Example question** — Which support workflow should a small product team investigate first?
+
+The assistant gathers context about the decision, researches the options and assesses the evidence before producing a recommendation. The [project walkthrough](https://resume.maswadkar.com/work/deep-research-agent/) uses a fictional example to show how the report separates sources, confidence and next steps.
 
 ### Key Features
 
-- **Universal Decision Support** - Handle any decision type (health, finance, technology, lifestyle, business, etc.)
-- **Real AI-Powered Research** - Complete integration with Google Gemini 2.5 Pro for actual research
-- **6-Stage Research Process** - Comprehensive iterative methodology from information gathering to final conclusions
-- **Dynamic Personalization** - AI-powered intelligent question generation with adaptive conversation modes
-- **Context-Aware Analysis** - Advanced pattern recognition and priority detection for personalized insights
-- **Evidence-Based Analysis** - Source reliability scoring and fact-checking across all stages
-- **Personalized Recommendations** - Context-aware analysis tailored to user's specific situation
-- **Professional Reports** - Three depth levels (Quick/Standard/Detailed) with implementation guidance
-- **Session Persistence** - Complete research session storage and retrieval
-- **Real-Time Progress** - Visual progress indicators during research process
-- **VS Code Integration** - Built-in tasks for streamlined workflow
+- **Six-stage workflow** — Collect a question, clarify constraints, research, evaluate evidence, analyse findings and generate a report.
+- **Conversation modes** — Adjust how much context to gather before starting research.
+- **Reports** — Choose quick, standard or detailed Markdown output with source references and confidence indicators.
+- **Saved sessions** — Follow progress and resume a previous decision from local JSON files.
 
 ## 🏗️ Architecture
 
@@ -67,8 +64,8 @@ The Deep Research Agent is a complete, production-ready AI-powered decision supp
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
-   cd deep-research-agent
+   git clone https://github.com/lumensparkxy/ai-deep-research-agent.git
+   cd ai-deep-research-agent
    ```
 
 2. **Create virtual environment:**
@@ -203,7 +200,7 @@ python run_tests.py --core         # Core functionality tests
 ## 📁 Project Structure
 
 ```
-deep-research-agent/
+ai-deep-research-agent/
 ├── main.py                     # Entry point
 ├── requirements.txt            # Dependencies
 ├── .env.example               # Environment template
@@ -479,22 +476,22 @@ Generated reports include:
 
 ## 🤝 Contributing
 
-This project is a complete, production-ready AI research system that demonstrates:
+The project demonstrates the following capabilities.
 
 1. **Modular Architecture** - Independent, extensible components
 2. **Real AI Integration** - Google Gemini 2.5 Pro with grounding and search
 3. **Comprehensive Research** - 6-stage iterative methodology
 4. **Professional Output** - High-quality reports suitable for decision-making
 5. **User-Friendly Design** - Conversational interface with progress feedback
-6. **Production Quality** - Error handling, security, and data persistence
+6. **Reliability** - Error handling and local session persistence
 
-The system can handle any research topic and provides evidence-based recommendations with confidence scoring.
+Check the cited sources before relying on a recommendation. The confidence indicators are model assessments.
 
 ## 📄 License
 
 [License information to be added]
 
-## � Documentation
+## Documentation
 
 For comprehensive documentation, see the [`docs/`](docs/) folder:
 
